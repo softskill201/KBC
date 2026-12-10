@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080d20">
-<meta name="description" content="KBC-style interactive examination by Saraswati Shishu Mandir Sohagpur, Sohagpur.">
-<title>संत रैदास प्रश्नोत्तर प्रतियोगिता 2026 | सरस्वती शिशु मंदिर सोहागपुर</title>
+<meta name="description" content="Namami Digital Skills Academy — 30-question bilingual BCC quiz.">
+<title>NAMAMI DIGITAL SKILLS ACADEMY | BCC Quiz</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <style>
 :root{color-scheme:dark;--gold:#f6c85f;--blue:#4e8cff;--ink:#080d20;--panel:#111a35;--muted:#aab5d1;--green:#27c77b;--red:#ff596b}
@@ -71,13 +71,13 @@ footer{color:#9eb4d6}footer strong{color:#ffe5a0}
 
 
 /* School identity and supplied audio skin */
-.school-header{display:grid;grid-template-columns:104px minmax(0,1fr) 104px;align-items:center;justify-items:center;gap:clamp(12px,3vw,34px);width:min(1000px,calc(100% - 30px));margin:20px auto 8px;padding:12px 18px;border:0;border-radius:0;background:transparent;box-shadow:none}
-.school-logo{width:100px;height:100px;object-fit:contain;border:0;border-radius:0;background:transparent;padding:0;box-shadow:none}
+.school-header{display:grid;grid-template-columns:90px minmax(0,1fr);align-items:center;justify-items:center;gap:clamp(12px,3vw,34px);width:min(1000px,calc(100% - 30px));margin:20px auto 8px;padding:12px 18px;border:0;border-radius:0;background:transparent;box-shadow:none}
+.school-logo{width:82px;height:82px;object-fit:contain;border:0;border-radius:0;background:transparent;padding:0;box-shadow:none}
 .left-logo{justify-self:start}.right-logo{justify-self:end}
 .school-name{text-align:center;min-width:0}.school-name .brand{font-size:clamp(15px,2.6vw,25px);line-height:1.25;color:#ffe5a0;text-shadow:0 0 16px #ffca4c77}
 .creator{display:none}
 .nav-wrap{display:flex;justify-content:space-between;gap:14px;margin-top:20px}.nav-btn{min-width:130px}.nav-wrap{flex-wrap:wrap}.btn.paused{background:linear-gradient(180deg,#b8e8ff,#42a9e8);color:#03182b}
-@media(max-width:560px){.school-header{grid-template-columns:58px minmax(0,1fr) 58px;padding:8px 5px;gap:7px}.school-logo{width:56px;height:56px}.school-name .brand{font-size:12px;letter-spacing:.2px}.nav-btn{min-width:0;padding:13px 18px;font-size:13px}}
+@media(max-width:560px){.school-header{grid-template-columns:58px minmax(0,1fr);padding:8px 5px;gap:7px}.school-logo{width:56px;height:56px}.school-name .brand{font-size:12px;letter-spacing:.2px}.nav-btn{min-width:0;padding:13px 18px;font-size:13px}}
 
 
 /* KBC-inspired welcome screen: front-page-only visual treatment */
@@ -188,24 +188,24 @@ body{color:#f7fbff;-webkit-font-smoothing:antialiased;text-rendering:optimizeLeg
 <audio id="answerAudio" src="./assets/answer%20sound.mp3" preload="auto"></audio>
 <audio id="nextAudio" src="./assets/next%20button%20press%20sound.mp3" preload="auto"></audio>
 <audio id="holdAudio" src="./assets/write%20answer%20to%20press%20next%20button%20time.mp3" preload="auto" loop></audio>
-<header class="school-header"><img class="school-logo left-logo" src="./assets/school-logo.jpg" alt="सरस्वती शिशु मंदिर विद्यालय का लोगो"><div class="school-name"><div class="brand">सरस्वती शिशु मंदिर उ. मा. विद्यालय सोहागपुर</div></div><img class="school-logo right-logo" src="./assets/saraswati-logo.jpg" alt="माँ सरस्वती का प्रतीक"></header>
+<header class="school-header"><img class="school-logo" src="./assets/namami-logo.jpg" alt="Namami Digital Skills Academy logo"><div class="school-name"><div class="brand">NAMAMI DIGITAL SKILLS ACADEMY</div><div class="tagline">LEARN • GROW • ACHIEVE</div></div></header>
 <main>
 <section class="screen active" id="welcome">
 <div class="panel welcome-panel">
   <div class="welcome-orbit orbit-one"></div><div class="welcome-orbit orbit-two"></div>
-  <div class="kbc-emblem"><img src="assets/Ravi.jpg" alt="Ravi"></div>
-  <div class="welcome-kicker">✦ ज्ञान • आत्मविश्वास • सफलता ✦</div>
-  <div class="welcome-label">विशेष प्रश्नोत्तर प्रतियोगिता</div>
-  <h1 class="hero-title" id="examTitle">संत रैदास<br><span>प्रश्नोत्तर प्रतियोगिता 2026</span></h1>
-  <p class="welcome-description">अपनी जानकारी परखिए, हर प्रश्न का सही उत्तर चुनिए और बनिए ज्ञान के सितारे!</p>
-  <div class="welcome-facts"><span>21 प्रश्न</span><i></i><span>15 सेकंड प्रति प्रश्न</span><i></i><span>हर सही उत्तर पर 1 अंक</span></div>
-  <button class="btn welcome-start" id="startBtn"><span>प्रतियोगिता शुरू करें</span><b>➜</b></button>
-  <div class="welcome-footnote">शुभकामनाएँ! अपना सर्वश्रेष्ठ प्रदर्शन दीजिए।</div>
+  <div class="kbc-emblem"><img src="./assets/namami-logo.jpg" alt="Namami Digital Skills Academy"></div>
+  <div class="welcome-kicker">KNOWLEDGE • CONFIDENCE • SUCCESS</div>
+  <div class="welcome-label">BCC KNOWLEDGE CHALLENGE</div>
+  <h1 class="hero-title" id="examTitle">NAMAMI BCC<br><span>KNOWLEDGE CHALLENGE</span></h1>
+  <p class="welcome-description">Test your computer knowledge, choose the correct answer and become a knowledge champion!</p>
+  <div class="welcome-facts"><span>30 Questions</span><i></i><span>15 Seconds per Question</span><i></i><span>1 Point per Correct Answer</span></div>
+  <button class="btn welcome-start" id="startBtn"><span>START QUIZ</span><b>➜</b></button>
+  <div class="welcome-footnote">All the best! Give it your best performance.</div>
 </div></section>
-<section class="screen" id="quiz"><div class="exam-top"><span class="pill" id="progress">QUESTION 1 / 21</span><span class="pill">1 point per correct answer</span><span class="pill timer" id="timer">00:15</span></div><div class="live-counts"><span class="count-chip correct-count">✓ सही: <b id="liveCorrect">0</b></span><span class="count-chip wrong-count">✕ गलत: <b id="liveWrong">0</b></span><span class="count-chip skipped-count">↷ छूटे: <b id="liveSkipped">0</b></span></div><div class="track"><span id="progressBar"></span></div><div class="panel"><div class="eyebrow">YOUR QUESTION</div><div class="question-box" id="questionText"></div><div class="options" id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="nav-wrap"><button class="btn nav-btn" id="backBtn" type="button" disabled>← BACK</button><button class="btn nav-btn" id="pauseBackBtn" type="button" disabled>Ⅱ PAUSE &amp; BACK</button><button class="btn nav-btn" id="returnBtn" type="button" hidden>↩ RETURN TO QUIZ</button><button class="btn nav-btn" id="pauseBtn" type="button">Ⅱ PAUSE</button><button class="btn nav-btn" id="nextBtn" type="button" disabled>NEXT QUESTION&nbsp; →</button></div></div></section>
+<section class="screen" id="quiz"><div class="exam-top"><span class="pill" id="progress">QUESTION 1 / 30</span><span class="pill">1 point per correct answer</span><span class="pill timer" id="timer">00:15</span></div><div class="live-counts"><span class="count-chip correct-count">✓ Correct: <b id="liveCorrect">0</b></span><span class="count-chip wrong-count">✕ Wrong: <b id="liveWrong">0</b></span><span class="count-chip skipped-count">↷ Skipped: <b id="liveSkipped">0</b></span></div><div class="track"><span id="progressBar"></span></div><div class="panel"><div class="eyebrow">YOUR QUESTION</div><div class="question-box" id="questionText"></div><div class="options" id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="nav-wrap"><button class="btn nav-btn" id="backBtn" type="button" disabled>← BACK</button><button class="btn nav-btn" id="pauseBackBtn" type="button" disabled>Ⅱ PAUSE &amp; BACK</button><button class="btn nav-btn" id="returnBtn" type="button" hidden>↩ RETURN TO QUIZ</button><button class="btn nav-btn" id="pauseBtn" type="button">Ⅱ PAUSE</button><button class="btn nav-btn" id="nextBtn" type="button" disabled>NEXT QUESTION&nbsp; →</button></div></div></section>
 <section class="screen" id="result"><div class="panel"><div class="eyebrow">EXAM COMPLETED</div><h2 class="hero-title">YOUR RESULT</h2><div class="result-score" id="scoreText">0 / 21</div><div class="stats"><div class="stat"><strong id="correctCount">0</strong><span>CORRECT</span></div><div class="stat"><strong id="wrongCount">0</strong><span>WRONG</span></div><div class="stat"><strong id="skipCount">0</strong><span>UNANSWERED</span></div></div><p class="result-message" id="resultMessage"></p><button class="btn" id="restartBtn">PLAY AGAIN ↻</button></div></section>
 </main>
-<footer class="creator-footer">CREATED WITH PRIDE BY <strong>PAWAN SONI</strong></footer>
+<footer class="creator-footer">POWERED BY <strong>NAMAMI DIGITAL SKILLS ACADEMY</strong> • SOHAGPUR</footer>
 <script src="./questions.js"></script>
 <script>
 (()=>{
